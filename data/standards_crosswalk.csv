@@ -1,0 +1,101 @@
+﻿id,crosswalk_version,pinned_to,control_category,binds_actor,standards_family,document_revision,clause,relationship_strength,rationale,validation_status,supersession_state
+CW-001,1.0,September 2026,C1 Security architecture,R1,IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.3 Security,Supporting,,not independently validated,current
+CW-002,1.0,September 2026,C1 Security architecture,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SA-8 Security and Privacy Engineering Principles,Partial,,not independently validated,current
+CW-003,1.0,September 2026,C1 Security architecture,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SA-17 Developer Security Architecture and Design,Partial,,not independently validated,current
+CW-004,1.0,September 2026,C1 Security architecture,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SC-8 Transmission Confidentiality and Integrity,Partial,,not independently validated,current
+CW-005,1.0,September 2026,C1 Security architecture,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SC-51 Hardware-based Protection,Partial,,not independently validated,current
+CW-006,1.0,September 2026,C1 Security architecture,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,RA-9 Criticality Analysis,Supporting,,not independently validated,current
+CW-007,1.0,September 2026,C1 Security architecture,R1,IEC 62443-4-2,IEC 62443-4-2:2019,CR 3.1 Communication integrity,Partial,,not independently validated,current
+CW-008,1.0,September 2026,C1 Security architecture,R1,Other normative sources,DoDI 5200.44,DoDI 5200.44 protection of mission-critical functions,Supporting,,not independently validated,current
+CW-009,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,CM-7 Least Functionality,Partial,,not independently validated,current
+CW-010,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,AC-6 Least Privilege,Supporting,,not independently validated,current
+CW-011,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,MA-3 Maintenance Tools,Supporting,,not independently validated,current
+CW-012,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",IEC 62443-4-2,IEC 62443-4-2:2019,EDR 2.13 Use of physical diagnostic and test interfaces,Direct,,not independently validated,current
+CW-013,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",Other normative sources,Arm ADAC,Arm ADAC,Supporting,,not independently validated,current
+CW-014,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",Other normative sources,OpenTitan device life cycle,OpenTitan device life cycle,Supporting,,not independently validated,current
+CW-015,1.0,September 2026,C2 Secure debug and lifecycle states,"R1, R6",Other normative sources,IEEE 1149.1,IEEE 1149.1,Supporting,,not independently validated,current
+CW-016,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,"SI-7 Software, Firmware, and Information Integrity",Direct,,not independently validated,current
+CW-017,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SI-7(9) Verify Boot Process,Direct,,not independently validated,current
+CW-018,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SI-7(10) Protection of Boot Firmware,Direct,,not independently validated,current
+CW-019,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SI-7(15) Code Authentication,Direct,,not independently validated,current
+CW-020,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,CM-14 Signed Components,Partial,,not independently validated,current
+CW-021,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,IA-3 Device Identification and Authentication,Partial,,not independently validated,current
+CW-022,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",IEC 62443-4-2,IEC 62443-4-2:2019,CR 3.12 and CR 3.13 Provisioning product supplier and asset owner roots of trust,Direct,,not independently validated,current
+CW-023,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.14 Integrity of the boot process,Direct,,not independently validated,current
+CW-024,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",Other normative sources,NIST SP 800-193,SP 800-193,Direct,,not independently validated,current
+CW-025,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",Other normative sources,ISO/IEC 11889,ISO/IEC 11889,Supporting,,not independently validated,current
+CW-026,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",Other normative sources,TCG DICE,TCG DICE,Supporting,,not independently validated,current
+CW-027,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",Other normative sources,DMTF SPDM,DMTF SPDM,Supporting,,not independently validated,current
+CW-028,1.0,September 2026,C3 Roots of trust and attestation,"R1, R6, R8",Other normative sources,RFC 9334,RFC 9334,Supporting,,not independently validated,current
+CW-029,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.3.4 Physical Protection,Supporting,,not independently validated,current
+CW-030,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-9 Tamper Resistance and Detection,Direct,,not independently validated,current
+CW-031,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-9(1) Multiple Stages of the System Development Life Cycle,Partial,,not independently validated,current
+CW-032,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,PE-3(5) Tamper Protection,Partial,,not independently validated,current
+CW-033,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.11 Physical tamper resistance and detection,Direct,,not independently validated,current
+CW-034,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.11 RE(1) Notification of a tampering attempt,Direct,,not independently validated,current
+CW-035,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",Other normative sources,ISO/IEC 19790; NIST SP 800-140,ISO/IEC 19790 physical security with SP 800-140 AS07.26 and AS07.77,Direct,,not independently validated,current
+CW-036,1.0,September 2026,C4 Anti-tamper and tamper sensing,"R1, R5, R7",Other normative sources,JIL attack potential,JIL attack paths,Supporting,,not independently validated,current
+CW-037,1.0,September 2026,C5 Reverse-engineering resistance,R1,IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.3.3 Publication Approval,Supporting,,not independently validated,current
+CW-038,1.0,September 2026,C5 Reverse-engineering resistance,R1,IPC-1791E and IPC-1782B,IPC-1791E,3.3.4.9 Restricting Export-Controlled Data,Supporting,,not independently validated,current
+CW-039,1.0,September 2026,C5 Reverse-engineering resistance,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-9 Tamper Resistance and Detection,Partial,,not independently validated,current
+CW-040,1.0,September 2026,C5 Reverse-engineering resistance,R1,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SC-51 Hardware-based Protection,Supporting,,not independently validated,current
+CW-041,1.0,September 2026,C5 Reverse-engineering resistance,R1,IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.11,Partial,,not independently validated,current
+CW-042,1.0,September 2026,C5 Reverse-engineering resistance,R1,Other normative sources,ISO/IEC 19790; NIST SP 800-140,"ISO/IEC 19790 enclosure, coating, and potting hardness with SP 800-140 AS07.26",Partial,,not independently validated,current
+CW-043,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS5553E,AS5553E 3.1.3 Procurement of EEE Parts,Direct,,not independently validated,current
+CW-044,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS5553E,3.1.4 Purchasing Information,Partial,,not independently validated,current
+CW-045,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS5553E,3.1.7 Material Traceability and Control,Direct,,not independently validated,current
+CW-046,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6081A,AS6081A 3.4.3 Supplier Approval and Source Selection,Direct,,not independently validated,current
+CW-047,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6081A,3.4.5 Supply Chain Traceability,Direct,,not independently validated,current
+CW-048,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6081A,3.4.7 Material Control,Partial,,not independently validated,current
+CW-049,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1782B,1782 5.1 Material and Process Traceability Levels,Direct,,not independently validated,current
+CW-050,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.2 SCRM Policy,Partial,,not independently validated,current
+CW-051,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,3.2.1 Supplier Assessment,Partial,,not independently validated,current
+CW-052,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,3.4 Chain of Custody,Direct,,not independently validated,current
+CW-053,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,3.4.1 Traceability Records,Direct,,not independently validated,current
+CW-054,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,3.4.2 Serialization and Identification,Direct,,not independently validated,current
+CW-055,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-4 Provenance,Direct,,not independently validated,current
+CW-056,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-4(1) Identity,Direct,,not independently validated,current
+CW-057,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-4(2) Track and Trace,Direct,,not independently validated,current
+CW-058,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-4(3) Validate as Genuine and Not Altered,Partial,,not independently validated,current
+CW-059,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,"SR-4(4) Supply Chain Integrity, Pedigree",Partial,,not independently validated,current
+CW-060,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-6 Supplier Assessments,Partial,,not independently validated,current
+CW-061,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-11 Component Authenticity,Direct,,not independently validated,current
+CW-062,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-161r1,SR-13 Supplier Inventory,Supporting,,not independently validated,current
+CW-063,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SA-10 Developer Configuration Management,Direct,,not independently validated,current
+CW-064,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",Other normative sources,DFARS 252.246-7008,DFARS 252.246-7008 Sources of Electronic Parts,Direct,,not independently validated,current
+CW-065,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",Other normative sources,CISA HBOM framework,CISA HBOM framework,Supporting,,not independently validated,current
+CW-066,1.0,September 2026,"C6 Provenance, traceability, and authentication","R3, R4, R5, R7",Other normative sources,NTIA SBOM minimum elements,SBOM minimum elements,Supporting,,not independently validated,current
+CW-067,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS5553E,AS5553E 3.1.5 Verification of Purchased EEE Parts,Direct,,not independently validated,current
+CW-068,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6081A,AS6081A 3.4.6 Verification of Purchased Product,Direct,,not independently validated,current
+CW-069,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,AS6171/1 test evaluation,Direct,,not independently validated,current
+CW-070,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/2 visual and remarking,Direct,,not independently validated,current
+CW-071,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/3 X-ray fluorescence,Direct,,not independently validated,current
+CW-072,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/5 radiological,Direct,,not independently validated,current
+CW-073,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/6 acoustic microscopy,Direct,,not independently validated,current
+CW-074,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/7 electrical,Direct,,not independently validated,current
+CW-075,1.0,September 2026,C7 Inspection and test,"R4, R5, R7","SAE AS5553E, AS6081A, AS6171A",AS6171A,/11 design recovery,Direct,,not independently validated,current
+CW-076,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.1 Quality Requirements,Supporting,,not independently validated,current
+CW-077,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-10 Inspection of Systems or Components,Direct,,not independently validated,current
+CW-078,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-11(3) Anti-counterfeit Scanning,Direct,,not independently validated,current
+CW-079,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-4(3) Validate as Genuine and Not Altered,Partial,,not independently validated,current
+CW-080,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SA-11 Developer Testing and Evaluation,Supporting,,not independently validated,current
+CW-081,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",IEC 62443-4-2,IEC 62443-4-2:2019,CR 3.3 Security functionality verification,Supporting,,not independently validated,current
+CW-082,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",Other normative sources,IPC-A-610J; J-STD-001J; IPC-6012F; IPC-2226A,"IPC-A-610J, J-STD-001J, IPC-6012F, IPC-2226A",Supporting,,not independently validated,current
+CW-083,1.0,September 2026,C7 Inspection and test,"R4, R5, R7",Other normative sources,J-STD-033D,J-STD-033D,Supporting,,not independently validated,current
+CW-084,1.0,September 2026,C8 Runtime monitoring and field service,R8,"SAE AS5553E, AS6081A, AS6171A",AS5553E,AS5553E 3.1.6 Investigation,Supporting,,not independently validated,current
+CW-085,1.0,September 2026,C8 Runtime monitoring and field service,R8,"SAE AS5553E, AS6081A, AS6171A",AS5553E,3.1.8 Reporting,Supporting,,not independently validated,current
+CW-086,1.0,September 2026,C8 Runtime monitoring and field service,R8,"SAE AS5553E, AS6081A, AS6171A",AS6081A,AS6081A 3.4.8 Control of Suspect Counterfeit Parts,Partial,,not independently validated,current
+CW-087,1.0,September 2026,C8 Runtime monitoring and field service,R8,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SI-4 System Monitoring,Direct,,not independently validated,current
+CW-088,1.0,September 2026,C8 Runtime monitoring and field service,R8,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,MA-2 Controlled Maintenance,Direct,,not independently validated,current
+CW-089,1.0,September 2026,C8 Runtime monitoring and field service,R8,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,MA-5 Maintenance Personnel,Partial,,not independently validated,current
+CW-090,1.0,September 2026,C8 Runtime monitoring and field service,R8,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-11(2) Configuration Control for Component Service and Repair,Direct,,not independently validated,current
+CW-091,1.0,September 2026,C8 Runtime monitoring and field service,R8,NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,IR-4 Incident Handling,Supporting,,not independently validated,current
+CW-092,1.0,September 2026,C8 Runtime monitoring and field service,R8,IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.10 Support for updates,Direct,,not independently validated,current
+CW-093,1.0,September 2026,C8 Runtime monitoring and field service,R8,IEC 62443-4-2,IEC 62443-4-2:2019,EDR 3.10 RE(1) Update authenticity and integrity,Direct,,not independently validated,current
+CW-094,1.0,September 2026,C8 Runtime monitoring and field service,R8,IEC 62443-4-2,IEC 62443-4-2:2019,CR 3.4 RE(2) Automated notification of integrity violations,Partial,,not independently validated,current
+CW-095,1.0,September 2026,C8 Runtime monitoring and field service,R8,Other normative sources,NIST SP 800-193,SP 800-193 recovery,Direct,,not independently validated,current
+CW-096,1.0,September 2026,C9 End-of-life sanitization and disposal,"R8, R9",IPC-1791E and IPC-1782B,IPC-1791E,1791E 3.4.4 Destruction of Scrap,Direct,,not independently validated,current
+CW-097,1.0,September 2026,C9 End-of-life sanitization and disposal,"R8, R9",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,SR-12 Component Disposal,Direct,,not independently validated,current
+CW-098,1.0,September 2026,C9 End-of-life sanitization and disposal,"R8, R9",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,MP-6 Media Sanitization,Direct,,not independently validated,current
+CW-099,1.0,September 2026,C9 End-of-life sanitization and disposal,"R8, R9",NIST SP 800-53 Rev. 5 and SP 800-161r1,SP 800-53 Rev. 5,"MP-6(1) Review, Approve, Track, Document, and Verify",Direct,,not independently validated,current
+CW-100,1.0,September 2026,C9 End-of-life sanitization and disposal,"R8, R9",Other normative sources,NIST SP 800-88,SP 800-88,Direct,,not independently validated,current

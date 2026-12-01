@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the associated article."
+title: "Data and code for: Beyond the Attack Surface: A Lifecycle Survey of PCBA Security, Accountability, and Assurance"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/parsamrf/pcba-lifecycle-survey-data"
+abstract: "Coding sheet of the 107 corpus works, the 100-clause standards crosswalk, and the scripts that reproduce the corpus counts and the exposure-salience index reported in the article."
+keywords:
+  - printed circuit board assembly
+  - hardware security
+  - supply-chain security
+  - lifecycle assurance
+authors:
+  - given-names: Xavier
+    family-names: Ramus
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Parsa
+    family-names: Mirfasihi
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Sadman
+    family-names: Shahil
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Josh
+    family-names: Dean
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Muhtasim Alam
+    family-names: Chowdhury
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Pratik
+    family-names: Satam
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
+  - given-names: Soheil
+    family-names: Salehi
+    affiliation: "Electrical and Computer Engineering Department, The University of Arizona"
